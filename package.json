@@ -1,7 +1,7 @@
 {
   "name": "koishi-plugin-lorg-payorder-check",
   "description": "一个用于检测用户支付状态的插件(自用)",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "main": "lib/index.js",
   "typings": "lib/index.d.ts",
   "files": [
