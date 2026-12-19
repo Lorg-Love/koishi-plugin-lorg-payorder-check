@@ -23,6 +23,9 @@
     "pay",
     "wordpress"
   ],
+  "scripts": {
+     "build": "tsc"
+  },
   "peerDependencies": {
     "koishi": "^4.18.7"
   },
