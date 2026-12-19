@@ -8,6 +8,14 @@
     "lib",
     "dist"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lorg-Love/koishi-plugin-lorg-payorder-check.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Lorg-Love/koishi-plugin-lorg-payorder-check/issues"
+  },
+  "homepage": "https://github.com/Lorg-Love/koishi-plugin-lorg-payorder-check",
   "license": "MIT",
   "keywords": [
     "lorg",
@@ -16,6 +24,9 @@
     "wordpress"
   ],
   "peerDependencies": {
+    "koishi": "^4.18.7"
+  },
+  "devDependencies": {
     "koishi": "^4.18.7"
   }
 }
